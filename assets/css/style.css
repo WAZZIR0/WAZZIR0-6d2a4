@@ -1,0 +1,23 @@
+﻿/* Simple responsive styles for Wildlife site */
+:root{--bg:#f6f7f8;--accent:#2a7a4e;--text:#222}
+*{box-sizing:border-box}
+body{font-family:system-ui,Segoe UI,Arial,sans-serif;margin:0;color:var(--text);background:var(--bg)}
+.container{max-width:1000px;margin:0 auto;padding:1rem}
+.site-header{background:#fff;border-bottom:1px solid #e6e6e6}
+.site-header .container{display:flex;align-items:center;gap:1rem}
+.logo{margin:0;color:var(--accent)}
+.nav{margin-left:auto;display:flex;gap:1rem}
+.nav a{color:inherit;text-decoration:none}
+.nav-toggle{display:none;background:none;border:0;font-size:1.25rem}
+.hero{background:linear-gradient(180deg,rgba(42,122,78,.12),transparent);padding:3rem 0;text-align:center}
+.hero h2{margin:0 0 .5rem}
+.btn{display:inline-block;padding:.5rem 1rem;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none}
+.intro{padding:2rem 0}
+.species-list{list-style:none;padding:0;display:flex;gap:1rem}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem}
+.thumb{background:#ddd;min-height:120px;display:flex;align-items:center;justify-content:center;color:#666;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.site-footer{padding:1rem 0;text-align:center;font-size:.9rem;color:#666;border-top:1px solid #eaeaea;margin-top:2rem;background:#fff}
+.contact-form{display:grid;gap:.5rem;max-width:480px}
+.contact-form input,.contact-form textarea{width:100%;padding:.5rem;border:1px solid #ccc;border-radius:4px}
+@media(max-width:700px){.nav{display:none}.nav-toggle{display:block;margin-left:auto}.site-header .container{justify-content:space-between}}
