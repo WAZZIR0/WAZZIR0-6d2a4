@@ -1,0 +1,5 @@
+﻿[build]
+  publish = "."
+  command = ""
+
+# No build command — static site at repository root
